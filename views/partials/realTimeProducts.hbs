@@ -1,0 +1,26 @@
+<header>
+    <h1 class="tituloProductos">Lista de Productos</h1>
+</header>
+<div id="listaProductos">
+    {{#each productos}}
+    <div id="{{id}}" class="productos">
+        <ul> 
+            <li><span class="nombres">Title: </span>{{title}} </li>
+            <li><span class="nombres">Description:</span> {{description}}</li>
+            <li><span class="nombres">Code:</span> {{code}} </li>
+            <li><span class="nombres">Price:</span> ${{price}} </li>
+            <li><span class="nombres">Stock:</span> {{stock}}</li>
+            <li><span class="nombres">Category:</span> {{category}}</li>
+        </ul>
+    <button value="{{id}}" class="BotonEliminar">Eliminar</button>
+    <br>    
+    </div>
+    {{/each}}
+</div>   
+    <br>
+    <br>
+    <button id="BotonCrear">Crear Producto</button>
+    <br>
+    <br>
+    <div id="formularioProducto">
+    </div>
